@@ -5,6 +5,7 @@ To create a marker-based WebAR experience using MindAR and Three.js, which detec
 
 
 ## ALGORITHM:
+
 ## STEP 1-
 Initialize AR Environment – Set up camera, renderer, and container using MindARThree.
 ## STEP 2-
